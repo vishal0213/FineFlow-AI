@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f7f8fc;
+    background-image:
+      radial-gradient(at 15% 15%, rgba(217, 249, 236, 0.65) 0px, transparent 50%),
+      radial-gradient(at 85% 20%, rgba(224, 231, 255, 0.55) 0px, transparent 50%),
+      radial-gradient(at 20% 85%, rgba(233, 213, 255, 0.35) 0px, transparent 50%);
+    color: #111827;
+    min-height: 100vh;
+  }
+}

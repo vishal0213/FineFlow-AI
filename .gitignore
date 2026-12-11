@@ -1,0 +1,10 @@
+﻿node_modules/
+frontend/node_modules/
+Backend/node_modules/
+.env
+*.env
+frontend/.env*
+Backend/.env
+dist/
+frontend/dist/
+*.log
