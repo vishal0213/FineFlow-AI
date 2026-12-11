@@ -1,21 +1,28 @@
 import { Search, Bell } from "lucide-react";
+import FinFlowLogo from "./FinFlowLogo";
 
 export default function TopBar({ searchQuery, setSearchQuery, user, onSignIn, onSignOut }) {
   const displayName = user?.name || user?.email || "User";
   return (
     <header className="flex items-center justify-between gap-4 px-4 sm:px-7 pt-5 pb-2">
-      <div className="relative w-full max-w-md">
-        <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
-        <input
-          type="text"
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-          placeholder="Search anything... (e.g. transactions, insights)"
-          className="w-full bg-white/85 backdrop-blur-sm border border-slate-200/80 focus:border-purple-300 focus:ring-2 focus:ring-purple-100 rounded-full pl-10 pr-14 py-2.5 text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 outline-none transition-all"
-        />
-        <span className="hidden sm:inline-block text-[11px] text-slate-400 bg-slate-100 px-2 py-0.5 rounded-md absolute right-3.5 top-1/2 -translate-y-1/2">
-          ⌘ K
-        </span>
+      <div className="flex items-center gap-3 w-full max-w-md">
+        <div className="lg:hidden shrink-0">
+          <FinFlowLogo size={28} showText={false} />
+        </div>
+
+        <div className="relative w-full">
+          <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search anything... (e.g. transactions, insights)"
+            className="w-full bg-white/85 backdrop-blur-sm border border-slate-200/80 focus:border-purple-300 focus:ring-2 focus:ring-purple-100 rounded-full pl-10 pr-14 py-2.5 text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 outline-none transition-all"
+          />
+          <span className="hidden sm:inline-block text-[11px] text-slate-400 bg-slate-100 px-2 py-0.5 rounded-md absolute right-3.5 top-1/2 -translate-y-1/2">
+            ⌘ K
+          </span>
+        </div>
       </div>
 
       <div className="flex items-center gap-2.5 shrink-0">
